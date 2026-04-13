@@ -94,4 +94,10 @@ public class TransactionService {
         }
     }
 
+    private JSONObject getUserFromUserService(String userId) {
+        JSONObject obj = new JSONObject();
+        obj.put("email", userId + "@mail.com"); // dummy logic
+        return obj;
+    }
+
 }
